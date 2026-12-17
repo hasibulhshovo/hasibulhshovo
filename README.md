@@ -6,7 +6,7 @@
 
 I build intelligent robots that learn from humans efficiently: asking the right question at the right moment, and assisting proactively.
 
-I am an AI researcher at **Cudio Inc.** and an MASc student at **Concordia University**, supervised by Dr. Ali Ayub. My work is in human-robot interaction: robots that learn from the humans around them, decide when a question is worth asking, and assist proactively using active learning, reinforcement learning, and large language models.
+I am an AI researcher at **Cudio Inc.** and a PhD student in Information Systems Engineering at **Concordia University**, supervised by Dr. Ali Ayub. My work is in human-robot interaction: robots that learn from the humans around them, decide when a question is worth asking, and assist proactively using active learning, reinforcement learning, and large language models.
 
 Before graduate school, I spent four years in industry as a software engineer, building ERP, backend, and machine learning systems for logistics, finance, and inventory.
 
@@ -40,10 +40,10 @@ More on my [website](https://hasibulhshovo.me) and [Google Scholar](https://scho
 
 ### 🌐 Find me
 
-[![Website](https://img.shields.io/badge/Website-hasibulhshovo.me-C6F432?labelColor=0B0B0B)](https://hasibulhshovo.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hasibulhshovo/)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.ca/citations?user=R-s6g28AAAAJ&hl=en)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Mh-Hasan-Shovo)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-4500-701X)
+<a href="https://hasibulhshovo.me" title="Website"><img src="assets/website.svg" alt="Website" height="26"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/hasibulhshovo/" title="LinkedIn"><img src="assets/linkedin.svg" alt="LinkedIn" height="26"></a>&nbsp;&nbsp;
+<a href="https://scholar.google.ca/citations?user=R-s6g28AAAAJ&hl=en" title="Google Scholar"><img src="assets/googlescholar.svg" alt="Google Scholar" height="26"></a>&nbsp;&nbsp;
+<a href="https://www.researchgate.net/profile/Mh-Hasan-Shovo" title="ResearchGate"><img src="assets/researchgate.svg" alt="ResearchGate" height="26"></a>&nbsp;&nbsp;
+<a href="https://orcid.org/0009-0000-4500-701X" title="ORCID"><img src="assets/orcid.svg" alt="ORCID" height="26"></a>
 
 Want to get in touch? Use the contact form on [my website](https://hasibulhshovo.me/#contact).
